@@ -22,7 +22,7 @@ if ($LASTEXITCODE -eq 0) {
    }
 
    # Define source and destination paths
-   $sourcePath = "target/URL-Archiver-1.0-RELEASE-jar-with-dependencies.jar"
+   $sourcePath = "target/URL-Archiver-1.0.1-jar-with-dependencies.jar"
    $destinationPath = Join-Path $binDir (Split-Path -Leaf $sourcePath)
 
    # Delete the existing file if it exists
