@@ -23,7 +23,7 @@ if [ $? -eq 0 ]; then
     mkdir -p bin
 
     # Move the JAR file to the 'bin' directory
-    mv target/URL-Archiver-1.0-RELEASE-jar-with-dependencies.jar bin/
+    mv target/URL-Archiver-1.0.1-jar-with-dependencies.jar bin/
 else
     echo "Build failed."
 fi
